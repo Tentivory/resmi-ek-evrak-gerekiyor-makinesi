@@ -13,7 +13,7 @@ import time
 import base64
 
 # Gizli protokol anahtarı (asla açılmasın)
-_gizli = base64.b64decode("S2F5eXVtIG9uYXkıIGdlcmVraXIuIEJpcm96IGthcmFyaW4gZGFoaSBmb3JtdWx1Lg==").decode('utf-8')
+_gizli = base64.b64decode("S2F5eXVtIG9uYXlpIGdlcmVraXIuIEJ1cm9rcmFzaSBzb25zdXpkdXIuIEdpemxpIHByb3Rva29sLg==").decode('utf-8')
 
 def resmi_degerlendirme(talep):
     print(f"\n[RESMİ SİSTEM] Talebiniz alındı: '{talep}'")
